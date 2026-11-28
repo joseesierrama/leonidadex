@@ -2034,7 +2034,7 @@ h2 em { text-shadow: 0 0 10px rgba(255, 79, 163, 0.75), 0 0 28px rgba(255, 46, 1
   $("#mapQRes").addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; if (b.dataset.g) selectGta(+b.dataset.g, true); else selectPin(b.dataset.id, true); $("#mapQRes").hidden = true; $("#mapQ").value = ""; });
   function regName(id) { var r = BASE.regiones.find(function (x) { return x.id === id; }); return r ? r.nombre : ""; }
   function photoControl(r) {
-    return r && r[9] ? '<div class="map-photo"><button type="button" class="btn btn-ghost" data-map-photo="'+r[0]+'">Ver foto del lugar</button><small>Foto del juego · GTADB · CC BY 4.0. Al abrirla conectas con GitHub.</small><div data-map-photo-slot></div></div>' : '';
+    return r && r[9] ? '<div class="map-photo"><button type="button" class="btn btn-ghost" data-map-photo="'+r[0]+'">Ver imagen de referencia</button><small>Foto o mapa de referencia · GTADB · CC BY 4.0. Al abrirla conectas con GitHub.</small><div data-map-photo-slot></div></div>' : '';
   }
   function renderCard() {
     if (gSel != null) { renderGtaCard(); return; }
